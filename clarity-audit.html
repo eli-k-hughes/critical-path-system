@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Clarity Audit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&family=Faustina:wght@700&family=Inter:wght@700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="print-button" onclick="window.print()">Print / Save as PDF</button>
+
+  <div class="page-wrap">
+    <main class="sheet">
+      <header class="sheet-header">
+        <div class="sheet-kicker-lines">
+          <span class="sheet-line"></span>
+          <span class="sheet-kicker">THE</span>
+          <span class="sheet-line"></span>
+        </div>
+        <div class="sheet-title">
+          <span class="word-clarity">CLARITY</span>
+          <span class="word-audit">AUDIT</span>
+        </div>
+        <p class="sheet-subtitle">Find the project that needs to ship.</p>
+      </header>
+
+      <section class="sheet-body">
+        <div class="step">
+          <label class="step-row">
+            <span class="step-checkbox">
+              <input type="checkbox" />
+              <span class="checkbox-box"></span>
+            </span>
+            <span class="step-text">
+              <span class="step-label">List all your unfinished projects. Then insert one below.</span>
+            </span>
+          </label>
+          <div class="prompt-group">
+            <input type="text" class="project-input" placeholder="Add a project..." />
+          </div>
+        </div>
+
+        <div class="step">
+          <label class="step-row">
+            <span class="step-checkbox">
+              <input type="checkbox" />
+              <span class="checkbox-box"></span>
+            </span>
+            <span class="step-text">
+              <span class="step-label">For each project, complete:</span>
+            </span>
+          </label>
+          <div class="prompt-group">
+            <p class="prompt-label">“This was meant to…”</p>
+            <textarea class="prompt-area" rows="2" placeholder="Write what this project was originally meant to do."></textarea>
+          </div>
+          <div class="prompt-group">
+            <p class="prompt-label">“It needs to…” <span class="prompt-hint">(e.g., capture emails, book calls)</span></p>
+            <textarea class="prompt-area" rows="2" placeholder="List what this project needs to do to work."></textarea>
+          </div>
+        </div>
+
+        <div class="step">
+          <label class="step-row">
+            <span class="step-checkbox">
+              <input type="checkbox" />
+              <span class="checkbox-box"></span>
+            </span>
+            <span class="step-text">
+              <span class="step-label">Label pieces as:</span>
+            </span>
+          </label>
+          <ul class="bullet-list">
+            <li><strong>Core</strong> <span class="bullet-hint">(delivers value)</span></li>
+            <li><strong>Infrastructure</strong> <span class="bullet-hint">(supports delivery)</span></li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <label class="step-row">
+            <span class="step-checkbox">
+              <input type="checkbox" />
+              <span class="checkbox-box"></span>
+            </span>
+            <span class="step-text">
+              <span class="step-label">Define the minimum live version you could launch</span>
+              <span class="step-hint">(e.g., homepage, opt-in, asset)</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="callout">
+          <p class="callout-title">
+            The only thing(s) that needs to ship to complete this is/are:
+          </p>
+          <textarea class="callout-area" rows="4" placeholder="Enter your answer here..."></textarea>
+        </div>
+      </section>
+
+      <footer class="sheet-footer">
+        <span class="footer-line"></span>
+        <p class="footer-text">Focus only on what’s essential to go live.</p>
+        <span class="footer-line"></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
+

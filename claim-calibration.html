@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claim Calibration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&family=Faustina:wght@700&family=Inter:wght@700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="print-button" onclick="window.print()">Print / Save as PDF</button>
+
+  <div class="page-wrap">
+    <main class="sheet">
+      <header class="sheet-header">
+        <div class="sheet-kicker-lines">
+          <span class="sheet-line"></span>
+          <span class="sheet-kicker">CLAIM</span>
+          <span class="sheet-line"></span>
+        </div>
+        <div class="sheet-title claim-title">
+          <span class="word-claim-main">CLAIM</span>
+          <span class="word-calibration">CALIBRATION</span>
+        </div>
+        <p class="sheet-subtitle">Get your bold statement to calm reality.</p>
+      </header>
+
+      <section class="sheet-body claim-body">
+        <!-- STEP 1 -->
+        <section class="b-step">
+          <header class="b-step-header">
+            <span class="b-step-label">– STEP 1 –</span>
+            <span class="b-step-title">WRITE</span>
+            <span class="b-step-rule"></span>
+          </header>
+          <p class="b-text">
+            Write your boldest version of the claim.<br />
+            Then read it and notice what makes you flinch.
+          </p>
+
+          <div class="c-claim-line">
+            <span class="c-claim-label">My claim is:</span>
+            <input type="text" class="c-claim-input" placeholder="Write your boldest claim here." />
+            <span class="c-claim-quote">”</span>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="b-step">
+          <header class="b-step-header">
+            <span class="b-step-label">– STEP 2 –</span>
+            <span class="b-step-title">SHRINK</span>
+            <span class="b-step-rule"></span>
+          </header>
+          <p class="b-text">
+            Identify what triggers your flinch:
+          </p>
+          <ul class="bullet-list claim-bullets">
+            <li><strong>Scale:</strong> Are you overpromising how much they’ll get/achieve?</li>
+            <li><strong>Certainty:</strong> Are you implying they’ll definitely get the result?</li>
+            <li><strong>Scope:</strong> Are you inflating how broad your claim is?</li>
+          </ul>
+
+          <p class="b-text">
+            Rewrite the claim by narrowing who it’s for, the outcome, or mechanism:
+          </p>
+
+          <div class="c-rewrite-line">
+            <span class="c-rewrite-prefix">“I help</span>
+            <input type="text" class="c-rewrite-input" placeholder="who" />
+            <span class="c-rewrite-prefix">achieve</span>
+            <input type="text" class="c-rewrite-input" placeholder="what outcome" />
+            <span class="c-rewrite-prefix">by</span>
+            <input type="text" class="c-rewrite-input" placeholder="how" />
+            <span class="c-rewrite-prefix">.”</span>
+          </div>
+
+          <p class="b-text c-remember-note">
+            Remember: better to say a single, clear, tangible thing than many vague, abstract things.
+          </p>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="b-step">
+          <header class="b-step-header">
+            <span class="b-step-label">– STEP 3 –</span>
+            <span class="b-step-title">READ &amp; FEEL</span>
+            <span class="b-step-rule"></span>
+          </header>
+          <p class="b-text">
+            Ask yourself:
+          </p>
+          <ul class="bullet-list claim-bullets">
+            <li>Read it again: <strong>Could I calmly explain how this actually works?</strong></li>
+            <li>Final check: <strong>Does this feel like me?</strong> Is this clear, useful, and tangible?</li>
+          </ul>
+          <p class="b-text c-remember-note">
+            Cut until you reach a version you’d feel confident repeating.
+          </p>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+

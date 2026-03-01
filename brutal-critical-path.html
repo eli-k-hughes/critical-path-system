@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Brutal Critical Path</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&family=Faustina:wght@700&family=Inter:wght@700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="print-button" onclick="window.print()">Print / Save as PDF</button>
+
+  <div class="page-wrap">
+    <main class="sheet">
+      <header class="sheet-header">
+        <div class="sheet-kicker-lines">
+          <span class="sheet-line"></span>
+          <span class="sheet-kicker">THE</span>
+          <span class="sheet-line"></span>
+        </div>
+        <div class="sheet-title brutal-title">
+          <span class="word-brutal">BRUTAL</span>
+          <span class="word-critical">CRITICAL</span>
+          <span class="word-path">PATH</span>
+        </div>
+        <p class="sheet-subtitle">Strip it down. Make it live.</p>
+      </header>
+
+      <section class="sheet-body brutal-body">
+        <!-- STEP 1 -->
+        <section class="b-step">
+          <header class="b-step-header">
+            <span class="b-step-label">– STEP 1 –</span>
+            <span class="b-step-title">DEFINE “LIVE” (LITERALLY)</span>
+            <span class="b-step-rule"></span>
+          </header>
+          <p class="b-text">Pick one project from your Clarity Audit.</p>
+          <p class="b-text">Now answer:</p>
+          <p class="b-text"><strong>What must exist for this to be public?</strong></p>
+
+          <div class="b-box">
+            <p class="b-box-heading">To be live, this project must:</p>
+            <textarea class="b-textarea" rows="3" placeholder="Describe what must exist for this to be public."></textarea>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="b-step">
+          <header class="b-step-header">
+            <span class="b-step-label">– STEP 2 –</span>
+            <span class="b-step-title">LIST EVERYTHING YOU THINK YOU NEED</span>
+            <span class="b-step-rule"></span>
+          </header>
+          <p class="b-text">
+            Write everything you believe is required before launch.<br />
+            No filtering. Just list.
+          </p>
+
+          <ol class="b-list">
+            <li>
+              <div class="b-list-row">
+                <div class="b-list-input-wrap">
+                  <input class="b-list-input" type="text" placeholder="Item 1" />
+                  <button type="button" class="b-cut-btn" title="Cross this out">×</button>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="b-list-row">
+                <div class="b-list-input-wrap">
+                  <input class="b-list-input" type="text" placeholder="Item 2" />
+                  <button type="button" class="b-cut-btn" title="Cross this out">×</button>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="b-list-row">
+                <div class="b-list-input-wrap">
+                  <input class="b-list-input" type="text" placeholder="Item 3" />
+                  <button type="button" class="b-cut-btn" title="Cross this out">×</button>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="b-list-row">
+                <div class="b-list-input-wrap">
+                  <input class="b-list-input" type="text" placeholder="Item 4" />
+                  <button type="button" class="b-cut-btn" title="Cross this out">×</button>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="b-list-row">
+                <div class="b-list-input-wrap">
+                  <input class="b-list-input" type="text" placeholder="Item 5" />
+                  <button type="button" class="b-cut-btn" title="Cross this out">×</button>
+                </div>
+                <button type="button" class="b-add-btn" title="Add item">+</button>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="b-step b-step-split">
+          <div class="b-step-main">
+            <header class="b-step-header">
+              <span class="b-step-label">– STEP 3 –</span>
+              <span class="b-step-title">CUT RUTHLESSLY</span>
+              <span class="b-step-rule"></span>
+            </header>
+            <p class="b-text">
+              For each item above, ask:
+            </p>
+            <p class="b-text">
+              If <strong>I removed this</strong>, could I still technically go live?
+            </p>
+            <p class="b-text">
+              If <strong>YES →</strong> Cross it out.<br />
+              If <strong>NO →</strong> It stays.
+            </p>
+            <p class="b-text b-text-note">
+              (Be honest. “Nice to have” = cut.)
+            </p>
+            <p class="b-text">
+              If someone cannot see it because the core isn’t ready, it’s cut.
+            </p>
+          </div>
+
+          <aside class="b-red-flags">
+            <h2 class="b-red-title">RED FLAGS (AUTOMATIC CUTS)</h2>
+            <p class="b-red-intro">
+              If it improves polish but not access, it’s cut.
+            </p>
+            <ul class="b-red-list">
+              <li>Testimonials <span class="b-red-note">(unless required for legal reasons)</span></li>
+              <li>Automation flows</li>
+              <li>Surveys</li>
+              <li>Advanced design</li>
+              <li>Custom tooling</li>
+              <li>Platform switching</li>
+              <li><em>“Making it stronger”</em></li>
+            </ul>
+          </aside>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
